@@ -25,3 +25,13 @@ Download:
 - deliveries.csv
 
 Place them inside the data/ folder.
+
+## Screenshots
+### Home Page
+![Home Page](screenshots/home-page.png)
+
+### Win Probability
+![Win Probability](screenshots/win-probability.png)
+
+### Win Probability Pie Chart
+![Win Probability Pie Chart](screenshots/win-probability-pie-chart.png)
