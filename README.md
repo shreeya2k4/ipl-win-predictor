@@ -26,7 +26,9 @@ Download:
 
 Place them inside the data/ folder.
 
+
 ## Screenshots
+
 ### Home Page
 ![Home Page](screenshots/home-page.png)
 
