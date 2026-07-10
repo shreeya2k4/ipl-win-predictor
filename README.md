@@ -3,6 +3,10 @@
 
 This project predicts IPL match win probabilities during the second innings using Machine Learning.
 
+## 🚀 Live Demo
+
+🔗 https://ipl-win-predictor-drkcvgmbepksxrforwexbs.streamlit.app/
+
 ## Features
 - Logistic Regression Model
 - Streamlit Web App
